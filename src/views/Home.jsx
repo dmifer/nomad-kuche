@@ -75,7 +75,7 @@ export default function Home({ lang = "en" }) {
             <h2 style={{ ...headingStyle(), textAlign: "center" }}>{t.workshop.title}</h2>
             <p style={{ ...subStyle(), margin: "0 auto" }}>{t.workshop.sub}</p>
           </FadeIn>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))", gap: 28 }}>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 20 }}>
             {t.workshop.items.map((w, i) => {
               const img = WORKSHOP_IMAGES[w.id];
               return (
@@ -89,7 +89,7 @@ export default function Home({ lang = "en" }) {
                       )}
                       <div style={{ padding: "28px 28px 32px", display: "flex", flexDirection: "column", flex: 1 }}>
                         <span style={{ fontFamily: "'Karla', sans-serif", fontSize: 11, fontWeight: 600, color: T.crimson, letterSpacing: "0.12em", textTransform: "uppercase", background: `${T.crimson}0D`, padding: "4px 12px", borderRadius: 20, alignSelf: "flex-start" }}>{h.facts}</span>
-                        <h3 style={{ fontFamily: "'EB Garamond', serif", fontSize: 26, fontWeight: 500, color: T.textDark, margin: "18px 0 10px" }}>{w.title}</h3>
+                        <h3 style={{ fontFamily: "'EB Garamond', serif", fontSize: 24, fontWeight: 500, color: T.textDark, margin: "18px 0 10px" }}>{w.title}</h3>
                         <p style={{ fontFamily: "'Karla', sans-serif", fontSize: 14, color: T.warmGray, lineHeight: 1.7, flex: 1 }}>{w.sub}</p>
                         <span style={{ marginTop: 20, fontFamily: "'Karla', sans-serif", fontSize: 14, fontWeight: 600, color: T.crimson, letterSpacing: "0.04em" }}>{h.workshopsCta}</span>
                       </div>
@@ -99,13 +99,28 @@ export default function Home({ lang = "en" }) {
               );
             })}
             <FadeIn delay={t.workshop.items.length * 0.12} style={{ height: "100%" }}>
+              <TLink href={PAGES.supper[lang]} className="card-link" event="offer_cta_click" params={{ click_text: h.supper.cta, offer_name: "nye_supper_club" }}>
+                <div className="card" style={{ background: "white", borderRadius: 10, overflow: "hidden", border: `1px solid ${T.ivoryDark}`, height: "100%", display: "flex", flexDirection: "column" }}>
+                  <div style={{ aspectRatio: "4/3", background: "#802520", display: "flex", alignItems: "center", justifyContent: "center", textAlign: "center", padding: 24 }}>
+                    <span style={{ fontFamily: "'EB Garamond', serif", fontStyle: "italic", fontSize: 38, lineHeight: 1.15, color: T.ivory }}>{h.supper.title}</span>
+                  </div>
+                  <div style={{ padding: "28px 28px 32px", display: "flex", flexDirection: "column", flex: 1 }}>
+                    <span style={{ fontFamily: "'Karla', sans-serif", fontSize: 11, fontWeight: 600, color: T.crimson, letterSpacing: "0.12em", textTransform: "uppercase", background: `${T.crimson}0D`, padding: "4px 12px", borderRadius: 20, alignSelf: "flex-start" }}>{h.supper.tag}</span>
+                    <h3 style={{ fontFamily: "'EB Garamond', serif", fontSize: 24, fontWeight: 500, color: T.textDark, margin: "18px 0 10px" }}>{h.supper.title}</h3>
+                    <p style={{ fontFamily: "'Karla', sans-serif", fontSize: 14, color: T.warmGray, lineHeight: 1.7, flex: 1 }}>{h.supper.text}</p>
+                    <span style={{ marginTop: 20, fontFamily: "'Karla', sans-serif", fontSize: 14, fontWeight: 600, color: T.crimson, letterSpacing: "0.04em" }}>{h.supper.cta} →</span>
+                  </div>
+                </div>
+              </TLink>
+            </FadeIn>
+            <FadeIn delay={t.workshop.items.length * 0.12 + 0.12} style={{ height: "100%" }}>
               <TLink href={PAGES.gift[lang]} className="card-link" event="offer_cta_click" params={{ click_text: h.gift.cta, offer_name: "gift_voucher" }}>
                 <div className="card" style={{ background: "white", borderRadius: 10, overflow: "hidden", border: `1px solid ${T.ivoryDark}`, height: "100%", display: "flex", flexDirection: "column" }}>
                   {/* Voucher artwork is shown whole (contain) on its own background colour */}
                   <img src="/voucher_card.jpg" alt="" width={1200} height={849} loading="lazy" decoding="async" style={{ width: "100%", height: "auto", aspectRatio: "4/3", objectFit: "contain", background: "#802520", display: "block" }} />
                   <div style={{ padding: "28px 28px 32px", display: "flex", flexDirection: "column", flex: 1 }}>
                     <span style={{ fontFamily: "'Karla', sans-serif", fontSize: 11, fontWeight: 600, color: T.crimson, letterSpacing: "0.12em", textTransform: "uppercase", background: `${T.crimson}0D`, padding: "4px 12px", borderRadius: 20, alignSelf: "flex-start" }}>{h.gift.tag}</span>
-                    <h3 style={{ fontFamily: "'EB Garamond', serif", fontSize: 26, fontWeight: 500, color: T.textDark, margin: "18px 0 10px" }}>{h.gift.title}</h3>
+                    <h3 style={{ fontFamily: "'EB Garamond', serif", fontSize: 24, fontWeight: 500, color: T.textDark, margin: "18px 0 10px" }}>{h.gift.title}</h3>
                     <p style={{ fontFamily: "'Karla', sans-serif", fontSize: 14, color: T.warmGray, lineHeight: 1.7, flex: 1 }}>{h.gift.text}</p>
                     <span style={{ marginTop: 20, fontFamily: "'Karla', sans-serif", fontSize: 14, fontWeight: 600, color: T.crimson, letterSpacing: "0.04em" }}>{h.gift.cta} →</span>
                   </div>

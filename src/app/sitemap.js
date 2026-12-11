@@ -3,7 +3,7 @@ import { PAGES } from "../pages";
 export const dynamic = "force-static";
 
 const BASE = "https://nomadkuche.com";
-const PRIORITY = { home: 1, manty: 0.9, lagman: 0.9, gift: 0.7, story: 0.6, gallery: 0.5, privacy: 0.2, impressum: 0.2 };
+const PRIORITY = { home: 1, manty: 0.9, lagman: 0.9, supper: 0.9, gift: 0.7, story: 0.6, gallery: 0.5, privacy: 0.2, impressum: 0.2 };
 
 // noindex pages (thank-you) are deliberately left out.
 export default function sitemap() {

@@ -6,6 +6,7 @@ export const en = {
     { label: "Home", key: "home" },
     { label: "Manty", key: "manty" },
     { label: "Lagman", key: "lagman" },
+    { label: "NYE Supper Club", key: "supper" },
     { label: "Gift", key: "gift" },
     { label: "Story", key: "story" },
     { label: "Gallery", key: "gallery" },
@@ -16,6 +17,12 @@ export const en = {
     workshopsCta: "View & book →",
     facts: "12–15 guests · 2–3 h",
     aboutTeaserCta: "Read our story →",
+    supper: {
+      tag: "31 December · Vienna",
+      title: "New Year’s Eve Supper Club",
+      text: "A cosy vegetarian dinner with a shared table, good food and space to meet new people. Come solo or bring a friend.",
+      cta: "See the menu & book",
+    },
     gift: {
       tag: "Voucher",
       title: "Gift a Workshop",
@@ -26,6 +33,22 @@ export const en = {
       title: "Private Events & Collaborations",
       sub: "Your group, your occasion, or a partnership - tell us what you have in mind.",
     },
+  },
+
+  supper_page: {
+    kicker: "31 December · Vienna",
+    title: "New Year’s Eve Supper Club",
+    text: "Maria and I are hosting a cosy vegetarian dinner with a shared table, good food and space to meet new people. Come solo or invite a friend. We’d love to welcome 2027 with you! ✨",
+    cta: "Reserve a seat",
+    menuTitle: "The Menu",
+    menu: [
+      { course: "Welcome drink", dishes: ["Alcohol-free pomegranate & mandarin spritz"] },
+      { course: "To share", dishes: ["Artisan sourdough with whipped miso & honey butter", "Mini savoury pancakes with roasted aubergine caviar", "Winter Garden Salad"] },
+      { course: "Main", dishes: ["Uyghur Lagman – Hand-Pulled Noodles with a Rich Vegetable Sauce"] },
+      { course: "Dessert & tea", dishes: ["Medovik – Traditional Honey Layer Cake"] },
+    ],
+    menuFoot: "Nomad Küche · 31 December · Vienna",
+    alsoPre: "Also on offer: ",
   },
 
   workshop_page: {
@@ -49,6 +72,7 @@ export const en = {
   pages: {
     manty: { title: "Manty Cooking Workshop in Vienna — Nomad Küche", description: "Learn to make manty by hand: dough, filling, folds, sauces and a shared table. A 2–3 hour cooking workshop for 12–15 guests in Vienna." },
     lagman: { title: "Lagman Cooking Workshop in Vienna — Nomad Küche", description: "Pull lagman noodles by hand and cook a rich, savoury sauce. A 2–3 hour cooking workshop for 12–15 guests in Vienna." },
+    supper: { title: "New Year’s Eve Supper Club in Vienna — Nomad Küche", description: "A cosy vegetarian New Year’s Eve dinner at a shared table in Vienna. Come solo or bring a friend and welcome 2027 with us." },
     gift: { title: "Gift a Cooking Workshop — Nomad Küche", description: "Give a Central Asian cooking workshop in Vienna as a gift. Voucher for Manty, Lagman or a free amount." },
     gallery: { title: "Gallery — Nomad Küche", description: "Photos from Nomad Küche cooking workshops in Vienna: handmade manty, shared tables and Central Asian food." },
     story: { title: "Our Story — Nomad Küche", description: "The story behind Nomad Küche: a Uyghur family, a Kyrgyz kitchen and Central Asian food culture shared in Vienna." },
@@ -107,6 +131,7 @@ export const de = {
     { label: "Home", key: "home" },
     { label: "Manty", key: "manty" },
     { label: "Lagman", key: "lagman" },
+    { label: "Silvester Supper Club", key: "supper" },
     { label: "Gutschein", key: "gift" },
     { label: "Geschichte", key: "story" },
     { label: "Galerie", key: "gallery" },
@@ -117,6 +142,12 @@ export const de = {
     workshopsCta: "Ansehen & buchen →",
     facts: "12–15 Gäste · 2–3 Std.",
     aboutTeaserCta: "Unsere Geschichte lesen →",
+    supper: {
+      tag: "31. Dezember · Wien",
+      title: "Silvester Supper Club",
+      text: "Ein gemütliches vegetarisches Abendessen an einem gemeinsamen Tisch – mit gutem Essen und Raum, neue Leute kennenzulernen. Komm allein oder bring eine Freundin / einen Freund mit.",
+      cta: "Menü ansehen & buchen",
+    },
     gift: {
       tag: "Gutschein",
       title: "Einen Workshop verschenken",
@@ -127,6 +158,22 @@ export const de = {
       title: "Private Events & Kooperationen",
       sub: "Deine Gruppe, dein Anlass oder eine Partnerschaft – erzähl uns, was du vorhast.",
     },
+  },
+
+  supper_page: {
+    kicker: "31. Dezember · Wien",
+    title: "Silvester Supper Club",
+    text: "Maria und ich laden zu einem gemütlichen vegetarischen Dinner an einem gemeinsamen Tisch ein – mit gutem Essen und Raum, neue Leute kennenzulernen. Komm allein oder bring eine Freundin / einen Freund mit. Wir freuen uns, 2027 mit dir zu begrüßen! ✨",
+    cta: "Platz reservieren",
+    menuTitle: "Das Menü",
+    menu: [
+      { course: "Willkommensdrink", dishes: ["Alkoholfreier Granatapfel-Mandarinen-Spritz"] },
+      { course: "Zum Teilen", dishes: ["Sauerteigbrot vom Handwerksbäcker mit Miso-Honigbutter", "Kleine herzhafte Pancakes mit geröstetem Auberginenkaviar", "Wintergarten-Salat"] },
+      { course: "Hauptgang", dishes: ["Uigurischer Lagman – handgezogene Nudeln mit reichhaltiger Gemüsesauce"] },
+      { course: "Dessert & Tee", dishes: ["Medovik – traditioneller Honigschichtkuchen"] },
+    ],
+    menuFoot: "Nomad Küche · 31. Dezember · Wien",
+    alsoPre: "Ebenfalls im Angebot: ",
   },
 
   workshop_page: {
@@ -150,6 +197,7 @@ export const de = {
   pages: {
     manty: { title: "Manty-Kochworkshop in Wien — Nomad Küche", description: "Manty von Hand zubereiten: Teig, Füllung, Falten, Saucen und eine gemeinsame Tafel. Kochworkshop für 12–15 Gäste in Wien, 2–3 Stunden." },
     lagman: { title: "Lagman-Kochworkshop in Wien — Nomad Küche", description: "Lagman-Nudeln von Hand ziehen und eine herzhafte Sauce kochen. Kochworkshop für 12–15 Gäste in Wien, 2–3 Stunden." },
+    supper: { title: "Silvester Supper Club in Wien — Nomad Küche", description: "Ein gemütliches vegetarisches Silvester-Dinner an einem gemeinsamen Tisch in Wien. Komm allein oder mit Freund:in und begrüße 2027 mit uns." },
     gift: { title: "Kochworkshop verschenken — Nomad Küche", description: "Verschenke einen zentralasiatischen Kochworkshop in Wien. Gutschein für Manty, Lagman oder einen freien Betrag." },
     gallery: { title: "Galerie — Nomad Küche", description: "Fotos von den Kochworkshops von Nomad Küche in Wien: handgemachte Manty, gemeinsame Tafeln und zentralasiatisches Essen." },
     story: { title: "Unsere Geschichte — Nomad Küche", description: "Die Geschichte hinter Nomad Küche: eine uigurische Familie, eine kirgisische Küche und zentralasiatische Esskultur in Wien." },

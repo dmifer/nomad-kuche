@@ -17,6 +17,7 @@ export const VOUCHER_MIN = 20;
 // Cal.com event slugs (cal.com/nomadkuche/<slug>). The Lagman event must exist in Cal.com.
 export const WORKSHOPS = {
   manty: { slug: "manty-workshop", bookingType: "manty_workshop", event: "booking_manty" },
+  supper: { slug: "new-year-supper-club", bookingType: "new_year_supper_club", event: "booking_supper" },
   lagman: { slug: "lagman-workshop", bookingType: "lagman_workshop", event: "booking_lagman" },
 };
 

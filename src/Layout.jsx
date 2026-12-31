@@ -9,7 +9,7 @@ import { OPEN_CONSENT_EVENT } from "./ConsentBanner";
 import { formStyles } from "./forms";
 import { KusKanat } from "./ornaments";
 import { btnPrimary, btnOutline, asLink } from "./styles";
-import { OWNER_EMAIL, WHATSAPP_NUMBER, WHATSAPP_URL } from "./config";
+import { OWNER_EMAIL, WHATSAPP_NUMBER, WHATSAPP_URL, SUPPER_CLUB_VISIBLE } from "./config";
 
 const SECTION_IDS = ["about", "experiences", "workshop", "reviews", "reserve", "gift", "gallery", "founder", "contact"];
 
@@ -73,6 +73,7 @@ export default function Layout({ lang = "en", pageKey, hasReserve = false, child
   const [menuOpen, setMenuOpen] = useState(false);
   const [reserveInView, setReserveInView] = useState(false);
 
+  const navItems = t.nav.filter((l) => SUPPER_CLUB_VISIBLE || l.key !== "supper");
   const reserveHref = hasReserve ? "#reserve" : `${t.home}#workshop`;
   const linkHref = (l) => (l.key === "contact" ? `${t.home}#contact` : PAGES[l.key][lang]);
   const stickyShown = scrolled && !reserveInView && !menuOpen;
@@ -138,7 +139,7 @@ export default function Layout({ lang = "en", pageKey, hasReserve = false, child
         }}>Nomad Küche</a>
 
         <div style={{ gap: 20, alignItems: "center" }} className="desktop-nav">
-          {t.nav.map((l) => (
+          {navItems.map((l) => (
             <a key={l.key} href={linkHref(l)} onClick={onNav(l)} className="nav-link" style={navLinkStyle(l)}>{l.label}</a>
           ))}
           <a href={reserveHref} onClick={onReserve(t.reserveShort)} style={asLink({ ...btnOutline(T.gold), padding: "8px 24px", fontSize: 12, minHeight: 40 })}>{t.reserveShort}</a>
@@ -162,7 +163,7 @@ export default function Layout({ lang = "en", pageKey, hasReserve = false, child
           display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center",
           gap: 14, animation: "fadeIn .25s ease",
         }}>
-          {t.nav.map((l) => (
+          {navItems.map((l) => (
             <a key={l.key} href={linkHref(l)} onClick={onNav(l)} style={{
               fontFamily: "'EB Garamond', serif", fontSize: 28, color: l.key === pageKey ? T.gold : T.ivory,
               letterSpacing: "0.02em", textDecoration: "none", padding: "8px 24px", minHeight: 44,
@@ -187,7 +188,7 @@ export default function Layout({ lang = "en", pageKey, hasReserve = false, child
             <p style={{ fontFamily: "'Karla', sans-serif", fontSize: 12, color: T.warmGrayLight, letterSpacing: "0.04em", lineHeight: 1.7 }}>{t.footer.tagline}</p>
           </div>
           <FooterCol title={t.footer_cols.explore}>
-            {t.nav.map((l) => <FooterLink key={l.key} href={linkHref(l)}>{l.label}</FooterLink>)}
+            {navItems.map((l) => <FooterLink key={l.key} href={linkHref(l)}>{l.label}</FooterLink>)}
           </FooterCol>
           <FooterCol title={t.footer_cols.contact}>
             <FooterLink href={`mailto:${OWNER_EMAIL}`} onClick={() => track("email_click", { link_url: `mailto:${OWNER_EMAIL}` })}>{OWNER_EMAIL}</FooterLink>

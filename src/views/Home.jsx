@@ -7,7 +7,7 @@ import Layout from "../Layout";
 import { FadeIn, TLink, ReviewsSection } from "../ui";
 import { SpiralSun, KusKanat, PetroSpiral, LeafBranch, StarBurst, TileMedallion, Divider, ImgPlaceholder } from "../ornaments";
 import { sectionPad, sectionPadWide, headingStyle, subStyle, eyebrow, btnPrimary, btnOutline, asLink } from "../styles";
-import { MAPS_REVIEWS_URL, OWNER_EMAIL, WHATSAPP_NUMBER, WHATSAPP_URL } from "../config";
+import { MAPS_REVIEWS_URL, OWNER_EMAIL, WHATSAPP_NUMBER, WHATSAPP_URL, SUPPER_CLUB_VISIBLE } from "../config";
 
 const WORKSHOP_IMAGES = { manty: { src: "/manty_card.jpg", w: 1200, h: 900 }, lagman: { src: "/lagman_card.jpg", w: 745, h: 559 } };
 
@@ -98,6 +98,7 @@ export default function Home({ lang = "en" }) {
                 </FadeIn>
               );
             })}
+            {SUPPER_CLUB_VISIBLE && (
             <FadeIn delay={t.workshop.items.length * 0.12} style={{ height: "100%" }}>
               <TLink href={PAGES.supper[lang]} className="card-link" event="offer_cta_click" params={{ click_text: h.supper.cta, offer_name: "nye_supper_club" }}>
                 <div className="card" style={{ background: "white", borderRadius: 10, overflow: "hidden", border: `1px solid ${T.ivoryDark}`, height: "100%", display: "flex", flexDirection: "column" }}>
@@ -113,7 +114,8 @@ export default function Home({ lang = "en" }) {
                 </div>
               </TLink>
             </FadeIn>
-            <FadeIn delay={t.workshop.items.length * 0.12 + 0.12} style={{ height: "100%" }}>
+            )}
+            <FadeIn delay={t.workshop.items.length * 0.12 + (SUPPER_CLUB_VISIBLE ? 0.12 : 0)} style={{ height: "100%" }}>
               <TLink href={PAGES.gift[lang]} className="card-link" event="offer_cta_click" params={{ click_text: h.gift.cta, offer_name: "gift_voucher" }}>
                 <div className="card" style={{ background: "white", borderRadius: 10, overflow: "hidden", border: `1px solid ${T.ivoryDark}`, height: "100%", display: "flex", flexDirection: "column" }}>
                   {/* Voucher artwork is shown whole (contain) on its own background colour */}

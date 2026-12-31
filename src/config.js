@@ -15,6 +15,10 @@ export const VOUCHER_FORM_ENDPOINT = "";
 export const VOUCHER_MIN = 20;
 
 // Cal.com event slugs (cal.com/nomadkuche/<slug>). The Lagman event must exist in Cal.com.
+// Set to true to show the New Year's Eve Supper Club (nav tab, home card, sitemap, indexing).
+// While false the page still exists at its URL but is unlinked and noindex.
+export const SUPPER_CLUB_VISIBLE = false;
+
 export const WORKSHOPS = {
   manty: { slug: "manty-workshop", bookingType: "manty_workshop", event: "booking_manty" },
   supper: { slug: "new-year-supper-club", bookingType: "new_year_supper_club", event: "booking_supper" },
